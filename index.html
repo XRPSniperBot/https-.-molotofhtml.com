@@ -1,0 +1,1318 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مولوتوف — تعلم HTML للأطفال</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <div class="nav-logo"><span class="logo-icon">🤖</span><span class="logo-text">مولوتوف</span></div>
+      <button class="nav-toggle" id="navToggle">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="nav-link active">الرئيسية</a></li>
+        <li><a href="#lessons" class="nav-link">الدروس</a></li>
+        <li><a href="#exam" class="nav-link">🧪 الاختبار</a></li>
+        <li><a href="#playground" class="nav-link">ساحة التجربة</a></li>
+        <li><a href="#scores" class="nav-link">🏆 النقاط</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="hero" id="hero">
+    <div class="container hero-container">
+      <div class="hero-content">
+        <h1 class="hero-title"><span class="title-line">أهلاً بيك في</span><span class="title-highlight">عالم HTML</span><span class="title-line">مع مولوتوف!</span></h1>
+        <p class="hero-desc">أنا <strong>مولوتوف</strong> 🤖، روبوتك التعليمي. هنشرح كل <strong>تاج HTML</strong> بالتفصيل: معناه، أهميته، أمثلة، واختبارات اختيارية وكتابية! 🎯</p>
+        <div class="hero-name-row">
+          <span class="hero-name-icon">✏️</span>
+          <input type="text" class="hero-name-input" id="userNameInput" placeholder="اكتب اسمك هنا..." maxlength="20">
+        </div>
+        <div class="hero-cta">
+          <a href="#lessons" class="btn btn-primary">ابدأ الرحلة 🚀</a>
+          <a href="#playground" class="btn btn-outline">جرّب بنفسك 🎮</a>
+        </div>
+      </div>
+      <div class="hero-robot">
+        <svg viewBox="0 0 300 400" class="robot-svg">
+          <ellipse cx="150" cy="380" rx="70" ry="12" fill="rgba(0,0,0,0.15)"/>
+          <rect x="100" y="340" width="30" height="35" rx="8" fill="#6D28D9"/>
+          <rect x="170" y="340" width="30" height="35" rx="8" fill="#6D28D9"/>
+          <rect x="90" y="220" width="120" height="130" rx="20" fill="url(#bodyGrad)"/>
+          <rect x="105" y="235" width="90" height="60" rx="12" fill="#1E293B" class="chest-screen"/>
+          <text x="150" y="272" text-anchor="middle" fill="#22D3EE" font-size="28" class="chest-emoji">😊</text>
+          <circle cx="120" cy="315" r="8" fill="#FACC15" class="btn-glow"/>
+          <circle cx="150" cy="315" r="8" fill="#FACC15" class="btn-glow" style="animation-delay:0.3s"/>
+          <circle cx="180" cy="315" r="8" fill="#FACC15" class="btn-glow" style="animation-delay:0.6s"/>
+          <g class="arm-right">
+            <rect x="48" y="230" width="40" height="20" rx="10" fill="#7C3AED" transform="rotate(-15, 68, 240)"/>
+            <circle cx="55" cy="245" r="12" fill="#6D28D9"/>
+            <rect x="10" y="228" width="40" height="18" rx="9" fill="#7C3AED" transform="rotate(-30, 30, 237)"/>
+            <circle cx="18" cy="230" r="10" fill="#5B21B6"/>
+          </g>
+          <g class="arm-left">
+            <rect x="212" y="230" width="40" height="20" rx="10" fill="#7C3AED" transform="rotate(15, 232, 240)"/>
+            <circle cx="245" cy="245" r="12" fill="#6D28D9"/>
+            <rect x="250" y="228" width="40" height="18" rx="9" fill="#7C3AED" transform="rotate(30, 270, 237)"/>
+            <circle cx="282" cy="230" r="10" fill="#5B21B6"/>
+          </g>
+          <rect x="130" y="200" width="40" height="25" rx="5" fill="#6D28D9"/>
+          <rect x="100" y="90" width="100" height="115" rx="18" fill="url(#headGrad)"/>
+          <line x1="150" y1="90" x2="150" y2="55" stroke="#FACC15" stroke-width="4" stroke-linecap="round" class="antenna-line"/>
+          <circle cx="150" cy="50" r="10" fill="#FACC15" class="antenna-ball"/>
+          <circle cx="150" cy="50" r="5" fill="#FEF08A" class="antenna-glow"/>
+          <g class="eyes">
+            <ellipse cx="127" cy="135" rx="18" ry="20" fill="white"/>
+            <ellipse cx="173" cy="135" rx="18" ry="20" fill="white"/>
+            <ellipse cx="130" cy="133" rx="12" ry="14" fill="#38BDF8" class="eye-pupil"/>
+            <ellipse cx="176" cy="133" rx="12" ry="14" fill="#38BDF8" class="eye-pupil"/>
+            <ellipse cx="134" cy="128" rx="5" ry="6" fill="white" class="eye-shine"/>
+            <ellipse cx="180" cy="128" rx="5" ry="6" fill="white" class="eye-shine"/>
+          </g>
+          <rect x="130" y="172" width="40" height="10" rx="5" fill="#5B21B6" class="mouth"/>
+          <circle cx="108" cy="155" r="10" fill="#F472B6" opacity="0.5" class="cheek"/>
+          <circle cx="192" cy="155" r="10" fill="#F472B6" opacity="0.5" class="cheek"/>
+          <defs>
+            <linearGradient id="bodyGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#A78BFA"/><stop offset="100%" stop-color="#7C3AED"/></linearGradient>
+            <linearGradient id="headGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#C4B5FD"/><stop offset="100%" stop-color="#8B5CF6"/></linearGradient>
+          </defs>
+        </svg>
+        <div class="speech-bubble" id="speechBubble"><p id="speechText">أنا مولوتوف 🤖! هنشرح كل تاج HTML بالتفصيل!</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="lessons" id="lessons">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">📚 شرح كل تاج HTML</h2>
+        <p class="section-desc">كل تاج: <strong>معناه</strong> 🔹 <strong>أهميته</strong> 🔹 <strong>مثال</strong> 🔹 <strong>اختبار اختياري</strong> 🔹 <strong>اختبار كتابي</strong></p>
+      </div>
+      <div class="lessons-progress">
+        <div class="progress-bar-bg"><div class="progress-bar-fill" id="progressFill" style="width:0%"></div></div>
+        <span class="progress-text" id="progressText">0 / 8</span>
+      </div>
+      <div class="lessons-grid" id="lessonsGrid">
+
+        <!-- ============================================================ -->
+        <!-- الدرس 1: أساسيات بناء الصفحة                                -->
+        <!-- ============================================================ -->
+        <div class="lesson-card" data-lesson="1">
+          <div class="lesson-number">1</div>
+          <div class="lesson-head">
+            <span class="lesson-icon">🏗️</span>
+            <h3 class="lesson-title">أساسيات بناء الصفحة</h3>
+            <span class="lesson-badge">5 تاجات</span>
+          </div>
+          <div class="lesson-body tag-list">
+
+            <!-- ===== التاج 1: DOCTYPE ===== -->
+            <div class="tag-card">
+              <div class="tag-visual-row">
+                <div class="tag-visual">
+                  <div class="tag-pill">&lt;!DOCTYPE html&gt;</div>
+                  <div class="tag-sticker">📜 تعريف</div>
+                </div>
+              </div>
+              <div class="tag-content">
+                <div class="tag-section"><span class="tag-label">📖 المعنى:</span> Document Type Declaration — تعريف نوع المستند. أول حاجة لازم تكتبها في أي صفحة HTML!</div>
+                <div class="tag-section importance">
+                  <span class="tag-label">🎯 أهميته:</span>
+                  <ul>
+                    <li>يُعلم المتصفح أن الصفحة تستخدم <strong>HTML5</strong> (أحدث إصدار)</li>
+                    <li>لازم يكون <strong>أول سطر</strong> في الملف — قبل أي حاجة!</li>
+                    <li>بدونه المتصفح ما يعرفش يفسر الكود صح 🚫</li>
+                  </ul>
+                </div>
+                <div class="tag-section">
+                  <span class="tag-label">💻 مثال:</span>
+                  <div class="lesson-code">
+                    <pre><code>&lt;!DOCTYPE html&gt;</code></pre>
+                  </div>
+                  <p class="tag-note">↑ أول سطر في أي صفحة HTML. مايحتاجش وسم إغلاق لأنه مجرد <strong>تعريف</strong> مش وسم عادي.</p>
+                </div>
+                <button class="btn btn-sm btn-code" data-code="1">▶ جرّب صفحة كاملة</button>
+              </div>
+              <div class="tag-questions">
+                <div class="mq-question" data-q="0">
+                  <p class="mq-q-text">اختياري: &lt;!DOCTYPE html&gt; بيقول للمتصفح إيه؟</p>
+                  <div class="mq-options">
+                    <button class="mq-opt" data-correct="true">إن دي صفحة HTML5</button>
+                    <button class="mq-opt" data-correct="false">إن دي صفحة CSS</button>
+                    <button class="mq-opt" data-correct="false">إن ده رابط</button>
+                  </div>
+                  <div class="mq-feedback"></div>
+                </div>
+                <div class="wq-question" data-q="0" data-answer="!DOCTYPE html">
+                  <p class="wq-q-text">كتابي: اكتب أول سطر في صفحة HTML: <code>____</code></p>
+                  <div class="wq-answer">
+                    <input type="text" class="wq-input" placeholder="اكتب الجواب..." dir="ltr">
+                    <button class="btn btn-xs btn-wq-check">✔ تحقق</button>
+                  </div>
+                  <div class="wq-feedback"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ===== التاج 2: html ===== -->
+            <div class="tag-card">
+              <div class="tag-visual-row">
+                <div class="tag-visual">
+                  <div class="tag-pill">&lt;html&gt; &lt;/html&gt;</div>
+                  <div class="tag-sticker">🧱 جذ</div>
+                </div>
+              </div>
+              <div class="tag-content">
+                <div class="tag-section"><span class="tag-label">📖 المعنى:</span> <strong>HTML</strong> = HyperText Markup Language. وسم <code>&lt;html&gt;</code> هو <strong>جذر</strong> الصفحة — كل حاجة جواه!</div>
+                <div class="tag-section importance">
+                  <span class="tag-label">🎯 أهميته:</span>
+                  <ul>
+                    <li>الوسم <strong>الأكبر</strong> في الصفحة — بيحتوي كل الوسوم التانية</li>
+                    <li>كل محتوى الصفحة يكتب <strong>جوة</strong> &lt;html&gt; و &lt;/html&gt;</li>
+                    <li>بدون HTML مش هتبقى صفحة HTML أصلاً! 😄</li>
+                  </ul>
+                </div>
+                <div class="tag-section">
+                  <span class="tag-label">💻 مثال:</span>
+                  <div class="lesson-code">
+                    <pre><code>&lt;html&gt;
+  &lt;head&gt;...&lt;/head&gt;
+  &lt;body&gt;...&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                  </div>
+                  <p class="tag-note">↑ &lt;html&gt; هو <strong>الوالد</strong> (Parent) لكل الوسوم. كل حاجة في الصفحة جواه!</p>
+                </div>
+                <button class="btn btn-sm btn-code" data-code="1">▶ جرّب</button>
+              </div>
+              <div class="tag-questions">
+                <div class="mq-question" data-q="1">
+                  <p class="mq-q-text">اختياري: &lt;html&gt; هو ...</p>
+                  <div class="mq-options">
+                    <button class="mq-opt" data-correct="true">جذر الصفحة — كل حاجة جواه</button>
+                    <button class="mq-opt" data-correct="false">وسم الصورة</button>
+                    <button class="mq-opt" data-correct="false">وسم الفقرة</button>
+                  </div>
+                  <div class="mq-feedback"></div>
+                </div>
+                <div class="wq-question" data-q="1" data-answer="html">
+                  <p class="wq-q-text">كتابي: ما اسم الوسم الجذر الذي يحتوي كل الصفحة؟ <code>&lt;____&gt;</code></p>
+                  <div class="wq-answer">
+                    <input type="text" class="wq-input" placeholder="اكتب الجواب..." dir="ltr">
+                    <button class="btn btn-xs btn-wq-check">✔ تحقق</button>
+                  </div>
+                  <div class="wq-feedback"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ===== التاج 3: head ===== -->
+            <div class="tag-card">
+              <div class="tag-visual-row">
+                <div class="tag-visual">
+                  <div class="tag-pill">&lt;head&gt; &lt;/head&gt;</div>
+                  <div class="tag-sticker">🧠 رأس</div>
+                </div>
+              </div>
+              <div class="tag-content">
+                <div class="tag-section"><span class="tag-label">📖 المعنى:</span> <strong>Head</strong> = رأس الصفحة. بيحتوي <strong>معلومات</strong> عن الصفحة مش بتتشاف في الصفحة نفسها.</div>
+                <div class="tag-section importance">
+                  <span class="tag-label">🎯 أهميته:</span>
+                  <ul>
+                    <li>فيه <strong>&lt;title&gt;</strong> — عنوان الصفحة (اللي يظهر في تبويب المتصفح)</li>
+                    <li>فيه معلومات لمحركات البحث (SEO) 🔍</li>
+                    <li>فيه روابط لملفات CSS و JS</li>
+                  </ul>
+                </div>
+                <div class="tag-section">
+                  <span class="tag-label">💻 مثال:</span>
+                  <div class="lesson-code">
+                    <pre><code>&lt;head&gt;
+  &lt;title&gt;صفحتي&lt;/title&gt;
+&lt;/head&gt;</code></pre>
+                  </div>
+                  <p class="tag-note">↑ الـ head زي <strong>السقف</strong> في البيت — محدش يشوفه بره بس هو مهم جداً!</p>
+                </div>
+                <button class="btn btn-sm btn-code" data-code="1">▶ جرّب</button>
+              </div>
+              <div class="tag-questions">
+                <div class="mq-question" data-q="2">
+                  <p class="mq-q-text">اختياري: معلومات الصفحة المخفية بنحطها في وسم إيه؟</p>
+                  <div class="mq-options">
+                    <button class="mq-opt" data-correct="false">&lt;body&gt;</button>
+                    <button class="mq-opt" data-correct="true">&lt;head&gt;</button>
+                    <button class="mq-opt" data-correct="false">&lt;h1&gt;</button>
+                  </div>
+                  <div class="mq-feedback"></div>
+                </div>
+                <div class="wq-question" data-q="2" data-answer="head">
+                  <p class="wq-q-text">كتابي: ما وسم رأس الصفحة اللي بنحط فيه معلومات مخفية؟ <code>&lt;____&gt;</code></p>
+                  <div class="wq-answer">
+                    <input type="text" class="wq-input" placeholder="اكتب الجواب..." dir="ltr">
+                    <button class="btn btn-xs btn-wq-check">✔ تحقق</button>
+                  </div>
+                  <div class="wq-feedback"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ===== التاج 4: title ===== -->
+            <div class="tag-card">
+              <div class="tag-visual-row">
+                <div class="tag-visual">
+                  <div class="tag-pill">&lt;title&gt; &lt;/title&gt;</div>
+                  <div class="tag-sticker">📌 عنوان</div>
+                </div>
+              </div>
+              <div class="tag-content">
+                <div class="tag-section"><span class="tag-label">📖 المعنى:</span> <strong>Title</strong> = عنوان الصفحة. اللي يظهر في <strong>تبويب المتصفح</strong> وفي نتائج البحث.</div>
+                <div class="tag-section importance">
+                  <span class="tag-label">🎯 أهميته:</span>
+                  <ul>
+                    <li>يظهر في <strong>تبويب المتصفح</strong> فوق 📑</li>
+                    <li>مهم جداً لمحركات البحث (SEO) 🔍</li>
+                    <li>بيظهر كعنوان لما حد يشارك الصفحة 📤</li>
+                  </ul>
+                </div>
+                <div class="tag-section">
+                  <span class="tag-label">💻 مثال:</span>
+                  <div class="lesson-code">
+                    <pre><code>&lt;title&gt;مولوتوف — تعلم HTML&lt;/title&gt;</code></pre>
+                  </div>
+                  <p class="tag-note">↑ اكتب عنوان مناسب ومعبّر عن محتوى الصفحة!</p>
+                </div>
+                <button class="btn btn-sm btn-code" data-code="1">▶ جرّب</button>
+              </div>
+              <div class="tag-questions">
+                <div class="mq-question" data-q="3">
+                  <p class="mq-q-text">اختياري: &lt;title&gt; بيظهر في إيه؟</p>
+                  <div class="mq-options">
+                    <button class="mq-opt" data-correct="false">جوة الصفحة</button>
+                    <button class="mq-opt" data-correct="true">تبويب المتصفح</button>
+                    <button class="mq-opt" data-correct="false">التذييل</button>
+                  </div>
+                  <div class="mq-feedback"></div>
+                </div>
+                <div class="wq-question" data-q="3" data-answer="title">
+                  <p class="wq-q-text">كتابي: وسم عنوان الصفحة اللي يظهر في تبويب المتصفح؟ <code>&lt;____&gt;</code></p>
+                  <div class="wq-answer">
+                    <input type="text" class="wq-input" placeholder="اكتب الجواب..." dir="ltr">
+                    <button class="btn btn-xs btn-wq-check">✔ تحقق</button>
+                  </div>
+                  <div class="wq-feedback"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ===== التاج 5: body ===== -->
+            <div class="tag-card">
+              <div class="tag-visual-row">
+                <div class="tag-visual">
+                  <div class="tag-pill">&lt;body&gt; &lt;/body&gt;</div>
+                  <div class="tag-sticker">🛋️ جسم</div>
+                </div>
+              </div>
+              <div class="tag-content">
+                <div class="tag-section"><span class="tag-label">📖 المعنى:</span> <strong>Body</strong> = جسم الصفحة. كل المحتوى اللي <strong>المستخدم يشوفه</strong> — نصوص، صور، فيديوهات، كل حاجة!</div>
+                <div class="tag-section importance">
+                  <span class="tag-label">🎯 أهميته:</span>
+                  <ul>
+                    <li>فيه كل <strong>المحتوى المرئي</strong> للمستخدم 👁️</li>
+                    <li>العناوين، الفقرات، الصور، القوائم — كلها جوة body</li>
+                    <li>بدون body المستخدم يشوف <strong>صفحة فاضية</strong>!</li>
+                  </ul>
+                </div>
+                <div class="tag-section">
+                  <span class="tag-label">💻 مثال:</span>
+                  <div class="lesson-code">
+                    <pre><code>&lt;body&gt;
+  &lt;h1&gt;أهلاً!&lt;/h1&gt;
+  &lt;p&gt;دي محتوياتي 🎉&lt;/p&gt;
+&lt;/body&gt;</code></pre>
+                  </div>
+                  <p class="tag-note">↑ كل حاجة المستخدم يشوفها في الصفحة تكون جوة &lt;body&gt;</p>
+                </div>
+                <button class="btn btn-sm btn-code" data-code="1">▶ جرّب</button>
+              </div>
+              <div class="tag-questions">
+                <div class="mq-question" data-q="4">
+                  <p class="mq-q-text">اختياري: المحتوى اللي المستخدم يشوفه بنكتبه في وسم إيه؟</p>
+                  <div class="mq-options">
+                    <button class="mq-opt" data-correct="false">&lt;head&gt;</button>
+                    <button class="mq-opt" data-correct="true">&lt;body&gt;</button>
+                    <button class="mq-opt" data-correct="false">&lt;title&gt;</button>
+                  </div>
+                  <div class="mq-feedback"></div>
+                </div>
+                <div class="wq-question" data-q="4" data-answer="body">
+                  <p class="wq-q-text">كتابي: ما وسم المحتوى المرئي للصفحة؟ <code>&lt;____&gt;</code></p>
+                  <div class="wq-answer">
+                    <input type="text" class="wq-input" placeholder="اكتب الجواب..." dir="ltr">
+                    <button class="btn btn-xs btn-wq-check">✔ تحقق</button>
+                  </div>
+                  <div class="wq-feedback"></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- ============================================================ -->
+        <!-- الدرس 2: العناوين                                           -->
+        <!-- ============================================================ -->
+        <div class="lesson-card" data-lesson="2">
+          <div class="lesson-number">2</div>
+          <div class="lesson-head">
+            <span class="lesson-icon">🪜</span>
+            <h3 class="lesson-title">العناوين — h1 إلى h6</h3>
+            <span class="lesson-badge">6 تاجات</span>
+          </div>
+          <div class="lesson-body tag-list">
+
+            <!-- ===== التاج: h1 ===== -->
+            <div class="tag-card">
+              <div class="tag-visual-row">
+                <div class="tag-visual">
+                  <div class="tag-pill t-h1">&lt;h1&gt; &lt;/h1&gt;</div>
+                  <div class="tag-sticker">🏆 الأكبر</div>
+                </div>
+              </div>
+              <div class="tag-content">
+                <div class="tag-section"><span class="tag-label">📖 المعنى:</span> <strong>H</strong>eading <strong>1</strong> — أكبر وأهم عنوان في الصفحة. زي <strong>اسم الكتاب</strong> 📕</div>
+                <div class="tag-section importance">
+                  <span class="tag-label">🎯 أهميته:</span>
+                  <ul>
+                    <li>أكبر عنوان في الصفحة — حجمه الأكبر وأهميته الأعلى</li>
+                    <li>يستخدم <strong>مرة واحدة</strong> في الصفحة (زي اسم الموقع)</li>
+                    <li>مهم جداً لمحركات البحث 🔍</li>
+                  </ul>
+                </div>
+                <div class="tag-section">
+                  <span class="tag-label">💻 مثال:</span>
+                  <div class="lesson-code"><pre><code>&lt;h1&gt;مولوتوف — تعلم HTML&lt;/h1&gt;</code></pre></div>
+                </div>
+                <button class="btn btn-sm btn-code" data-code="3">▶ جرّب</button>
+              </div>
+              <div class="tag-questions">
+                <div class="mq-question" data-q="0">
+                  <p class="mq-q-text">اختياري: أكبر عنوان في HTML هو إيه؟</p>
+                  <div class="mq-options">
+                    <button class="mq-opt" data-correct="true">&lt;h1&gt;</button>
+                    <button class="mq-opt" data-correct="false">&lt;h6&gt;</button>
+                    <button class="mq-opt" data-correct="false">&lt;h3&gt;</button>
+                  </div>
+                  <div class="mq-feedback"></div>
+                </div>
+                <div class="wq-question" data-q="0" data-answer="h1">
+                  <p class="wq-q-text">كتابي: ما وسم أكبر عنوان؟ <code>&lt;____&gt;</code></p>
+                  <div class="wq-answer">
+                    <input type="text" class="wq-input" placeholder="اكتب الجواب..." dir="ltr">
+                    <button class="btn btn-xs btn-wq-check">✔ تحقق</button>
+                  </div>
+                  <div class="wq-feedback"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ===== التاج: h2-h6 summary ===== -->
+            <div class="tag-card">
+              <div class="tag-visual-row">
+                <div class="tag-visual">
+                  <div class="tag-pill t-h2">&lt;h2&gt; - &lt;h6&gt;</div>
+                  <div class="tag-sticker">📊 باقي المستويات</div>
+                </div>
+              </div>
+              <div class="tag-content">
+                <div class="tag-section">
+                  <span class="tag-label">📖 المعنى:</span>
+                  العناوين من <strong>&lt;h2&gt;</strong> إلى <strong>&lt;h6&gt;</strong> — أحجام متناقصة.
+                </div>
+                <div class="tag-section importance">
+                  <span class="tag-label">🎯 أهميتها:</span>
+                  <ul>
+                    <li><strong>&lt;h2&gt;</strong> = عنوان فرعي (زي اسم الفصل)</li>
+                    <li><strong>&lt;h3&gt;</strong> = عنوان قسم</li>
+                    <li><strong>&lt;h4&gt;</strong> و <strong>&lt;h5&gt;</strong> و <strong>&lt;h6&gt;</strong> = أصغر فأصغر</li>
+                    <li>في 6 مستويات كاملة: h1 (أكبر) → h6 (أصغر)</li>
+                  </ul>
+                </div>
+                <div class="tag-section visual-headings-demo">
+                  <div class="heading-sample h1s">h1 — الأكبر</div>
+                  <div class="heading-sample h2s">h2 — كبير</div>
+                  <div class="heading-sample h3s">h3 — متوسط</div>
+                  <div class="heading-sample h4s">h4 — صغير</div>
+                  <div class="heading-sample h5s">h5 — أصغر</div>
+                  <div class="heading-sample h6s">h6 — الأصغر</div>
+                </div>
+                <button class="btn btn-sm btn-code" data-code="3">▶ جرّب</button>
+              </div>
+              <div class="tag-questions">
+                <div class="mq-question" data-q="1">
+                  <p class="mq-q-text">اختياري: في كام مستوى عنوان في HTML؟</p>
+                  <div class="mq-options">
+                    <button class="mq-opt" data-correct="false">4</button>
+                    <button class="mq-opt" data-correct="false">5</button>
+                    <button class="mq-opt" data-correct="true">6</button>
+                  </div>
+                  <div class="mq-feedback"></div>
+                </div>
+                <div class="wq-question" data-q="1" data-answer="h6">
+                  <p class="wq-q-text">كتابي: ما وسم أصغر عنوان؟ <code>&lt;____&gt;</code></p>
+                  <div class="wq-answer">
+                    <input type="text" class="wq-input" placeholder="اكتب الجواب..." dir="ltr">
+                    <button class="btn btn-xs btn-wq-check">✔ تحقق</button>
+                  </div>
+                  <div class="wq-feedback"></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- ============================================================ -->
+        <!-- الدرس 3: الفقرات والنصوص                                    -->
+        <!-- ============================================================ -->
+        <div class="lesson-card" data-lesson="3">
+          <div class="lesson-number">3</div>
+          <div class="lesson-head">
+            <span class="lesson-icon">📝</span>
+            <h3 class="lesson-title">الفقرات والنصوص</h3>
+            <span class="lesson-badge">2 تاج</span>
+          </div>
+          <div class="lesson-body tag-list">
+
+            <!-- ===== التاج: p ===== -->
+            <div class="tag-card">
+              <div class="tag-visual-row">
+                <div class="tag-visual">
+                  <div class="tag-pill">&lt;p&gt; &lt;/p&gt;</div>
+                  <div class="tag-sticker">💬 فقرة</div>
+                </div>
+              </div>
+              <div class="tag-content">
+                <div class="tag-section"><span class="tag-label">📖 المعنى:</span> <strong>P</strong>aragraph = فقرة نصية. بنستخدمه عشان نكتب <strong>نصوص طويلة</strong> 🖊️</div>
+                <div class="tag-section importance">
+                  <span class="tag-label">🎯 أهميته:</span>
+                  <ul>
+                    <li>لما تكتب موضوع أو شرح، كل فكرة رئيسية في <strong>&lt;p&gt;</strong></li>
+                    <li>كل فقرة بتظهر في <strong>سطر منفصل</strong> مع مسافة قبل وبعد</li>
+                    <li>يخلّي المحتوى <strong>منظم ومقروء</strong> 👌</li>
+                  </ul>
+                </div>
+                <div class="tag-section">
+                  <span class="tag-label">💻 مثال:</span>
+                  <div class="lesson-code"><pre><code>&lt;p&gt;أنا مولوتوف 🤖 هعلمك HTML.&lt;/p&gt;
+&lt;p&gt>دي فقرة تانية مستقلة.&lt;/p&gt;</code></pre></div>
+                </div>
+                <button class="btn btn-sm btn-code" data-code="5">▶ جرّب</button>
+              </div>
+              <div class="tag-questions">
+                <div class="mq-question" data-q="0">
+                  <p class="mq-q-text">اختياري: وسم الفقرة هو إيه؟</p>
+                  <div class="mq-options">
+                    <button class="mq-opt" data-correct="false">&lt;h1&gt;</button>
+                    <button class="mq-opt" data-correct="true">&lt;p&gt;</button>
+                    <button class="mq-opt" data-correct="false">&lt;a&gt;</button>
+                  </div>
+                  <div class="mq-feedback"></div>
+                </div>
+                <div class="wq-question" data-q="0" data-answer="p">
+                  <p class="wq-q-text">كتابي: ما وسم الفقرة؟ <code>&lt;____&gt;</code></p>
+                  <div class="wq-answer">
+                    <input type="text" class="wq-input" placeholder="اكتب الجواب..." dir="ltr">
+                    <button class="btn btn-xs btn-wq-check">✔ تحقق</button>
+                  </div>
+                  <div class="wq-feedback"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ===== التاج: br ===== -->
+            <div class="tag-card">
+              <div class="tag-visual-row">
+                <div class="tag-visual">
+                  <div class="tag-pill t-self">&lt;br&gt;</div>
+                  <div class="tag-sticker">⏎ سطر جديد</div>
+                </div>
+              </div>
+              <div class="tag-content">
+                <div class="tag-section"><span class="tag-label">📖 المعنى:</span> <strong>B</strong>reak <strong>R</strong>ow = كسر السطر. بينزل <strong>سطر جديد</strong> جوة النص ⏎</div>
+                <div class="tag-section importance">
+                  <span class="tag-label">🎯 أهميته:</span>
+                  <ul>
+                    <li>لما تحب تنزل سطر جديد <strong>جوة نفس الفقرة</strong></li>
+                    <li>وسم <strong>مفرد</strong> — مايحتاجش وسم إغلاق ✅</li>
+                    <li>مفيد للأغاني، القصائد، والعناوين القصيرة</li>
+                  </ul>
+                </div>
+                <div class="tag-section">
+                  <span class="tag-label">💻 مثال:</span>
+                  <div class="lesson-code"><pre><code>&lt;p&gt;أنا مولوتوف&lt;br&gt;
+وعالم HTML&lt;br&gt;
+خطوة بخطوة 💪&lt;/p&gt;</code></pre></div>
+                </div>
+                <button class="btn btn-sm btn-code" data-code="6">▶ جرّب</button>
+              </div>
+              <div class="tag-questions">
+                <div class="mq-question" data-q="1">
+                  <p class="mq-q-text">اختياري: &lt;br&gt; وسم ...</p>
+                  <div class="mq-options">
+                    <button class="mq-opt" data-correct="true">مفرد (مايحتاجش إغلاق)</button>
+                    <button class="mq-opt" data-correct="false">زوجي (يحتاج إغلاق)</button>
+                  </div>
+                  <div class="mq-feedback"></div>
+                </div>
+                <div class="wq-question" data-q="1" data-answer="br">
+                  <p class="wq-q-text">كتابي: ما وسم السطر الجديد؟ <code>&lt;____&gt;</code></p>
+                  <div class="wq-answer">
+                    <input type="text" class="wq-input" placeholder="اكتب الجواب..." dir="ltr">
+                    <button class="btn btn-xs btn-wq-check">✔ تحقق</button>
+                  </div>
+                  <div class="wq-feedback"></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- ============================================================ -->
+        <!-- الدرس 4: تنسيق النصوص                                      -->
+        <!-- ============================================================ -->
+        <div class="lesson-card" data-lesson="4">
+          <div class="lesson-number">4</div>
+          <div class="lesson-head">
+            <span class="lesson-icon">🎨</span>
+            <h3 class="lesson-title">تنسيق النصوص — عريض ومائل</h3>
+            <span class="lesson-badge">4 تاجات</span>
+          </div>
+          <div class="lesson-body tag-list">
+
+            <!-- ===== التاج: b ===== -->
+            <div class="tag-card">
+              <div class="tag-visual-row">
+                <div class="tag-visual">
+                  <div class="tag-pill">&lt;b&gt; &lt;/b&gt;</div>
+                  <div class="tag-sticker">🔲 عريض</div>
+                </div>
+              </div>
+              <div class="tag-content">
+                <div class="tag-section"><span class="tag-label">📖 المعنى:</span> <strong>B</strong>old = عريض. يخلّي النص <strong>غامق</strong> عشان يبرز 🔲</div>
+                <div class="tag-section importance"><span class="tag-label">🎯 أهميته:</span> لجذب الانتباه لكلمات مهمة في النص</div>
+                <div class="tag-section"><span class="tag-label">💻 مثال:</span>
+                  <div class="lesson-code"><pre><code>&lt;b&gt;هذا النص عريض&lt;/b&gt;</code></pre></div>
+                </div>
+                <button class="btn btn-sm btn-code" data-code="16">▶ جرّب</button>
+              </div>
+              <div class="tag-questions">
+                <div class="wq-question" data-q="0" data-answer="b">
+                  <p class="wq-q-text">كتابي: ما وسم النص العريض؟ <code>&lt;____&gt;</code></p>
+                  <div class="wq-answer">
+                    <input type="text" class="wq-input" placeholder="اكتب الجواب..." dir="ltr">
+                    <button class="btn btn-xs btn-wq-check">✔ تحقق</button>
+                  </div>
+                  <div class="wq-feedback"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ===== التاج: strong ===== -->
+            <div class="tag-card">
+              <div class="tag-visual-row">
+                <div class="tag-visual">
+                  <div class="tag-pill">&lt;strong&gt; &lt;/strong&gt;</div>
+                  <div class="tag-sticker">💪 مهم</div>
+                </div>
+              </div>
+              <div class="tag-content">
+                <div class="tag-section"><span class="tag-label">📖 المعنى:</span> <strong>Strong</strong> = قوي. نفس شكل &lt;b&gt; لكن له <strong>معنى أقوى</strong> لمحركات البحث</div>
+                <div class="tag-section importance"><span class="tag-label">🎯 أهميته:</span> للتأكيد على كلمات مهمة — محركات البحث تعرف إن دي كلمات أساسية 🔑</div>
+                <div class="tag-section"><span class="tag-label">💻 مثال:</span>
+                  <div class="lesson-code"><pre><code>&lt;strong&gt;HTML&lt;/strong&gt; لغة مهمة!</code></pre></div>
+                </div>
+                <button class="btn btn-sm btn-code" data-code="16">▶ جرّب</button>
+              </div>
+              <div class="tag-questions">
+                <div class="wq-question" data-q="1" data-answer="strong">
+                  <p class="wq-q-text">كتابي: ما وسم التأكيد القوي (نفس شكل b لكن أقوى معنى)؟ <code>&lt;____&gt;</code></p>
+                  <div class="wq-answer">
+                    <input type="text" class="wq-input" placeholder="اكتب الجواب..." dir="ltr">
+                    <button class="btn btn-xs btn-wq-check">✔ تحقق</button>
+                  </div>
+                  <div class="wq-feedback"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ===== التاج: i ===== -->
+            <div class="tag-card">
+              <div class="tag-visual-row">
+                <div class="tag-visual">
+                  <div class="tag-pill">&lt;i&gt; &lt;/i&gt;</div>
+                  <div class="tag-sticker">✏️ مائل</div>
+                </div>
+              </div>
+              <div class="tag-content">
+                <div class="tag-section"><span class="tag-label">📖 المعنى:</span> <strong>I</strong>talic = مائل. يخلّي النص <em>مائل</em> عشان يختلف عن النص العادي ✏️</div>
+                <div class="tag-section importance"><span class="tag-label">🎯 أهميته:</span> للكلمات الأجنبية، الاقتباسات، وأسماء الكتب</div>
+                <div class="tag-section"><span class="tag-label">💻 مثال:</span>
+                  <div class="lesson-code"><pre><code>&lt;i&gt;HTML&lt;/i&gt; لغة سهلة!</code></pre></div>
+                </div>
+                <button class="btn btn-sm btn-code" data-code="16">▶ جرّب</button>
+              </div>
+              <div class="tag-questions">
+                <div class="wq-question" data-q="2" data-answer="i">
+                  <p class="wq-q-text">كتابي: ما وسم النص المائل؟ <code>&lt;____&gt;</code></p>
+                  <div class="wq-answer">
+                    <input type="text" class="wq-input" placeholder="اكتب الجواب..." dir="ltr">
+                    <button class="btn btn-xs btn-wq-check">✔ تحقق</button>
+                  </div>
+                  <div class="wq-feedback"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ===== التاج: em ===== -->
+            <div class="tag-card">
+              <div class="tag-visual-row">
+                <div class="tag-visual">
+                  <div class="tag-pill">&lt;em&gt; &lt;/em&gt;</div>
+                  <div class="tag-sticker">🌟 تأكيد</div>
+                </div>
+              </div>
+              <div class="tag-content">
+                <div class="tag-section"><span class="tag-label">📖 المعنى:</span> <strong>Em</strong>phasis = تأكيد. نفس شكل &lt;i&gt; لكن للتأكيد على الكلام</div>
+                <div class="tag-section importance"><span class="tag-label">🎯 أهميته:</span> للتأكيد على كلمات — زي ما تكون بتقولها بصوت أعلى 🗣️</div>
+                <div class="tag-section"><span class="tag-label">💻 مثال:</span>
+                  <div class="lesson-code"><pre><code>&lt;em&gt;مهم جداً&lt;/em&gt; تتعلم HTML!</code></pre></div>
+                </div>
+                <button class="btn btn-sm btn-code" data-code="16">▶ جرّب</button>
+              </div>
+              <div class="tag-questions">
+                <div class="wq-question" data-q="3" data-answer="em">
+                  <p class="wq-q-text">كتابي: ما وسم التأكيد (نفس شكل i لكن أقوى معنى)؟ <code>&lt;____&gt;</code></p>
+                  <div class="wq-answer">
+                    <input type="text" class="wq-input" placeholder="اكتب الجواب..." dir="ltr">
+                    <button class="btn btn-xs btn-wq-check">✔ تحقق</button>
+                  </div>
+                  <div class="wq-feedback"></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- ============================================================ -->
+        <!-- الدرس 5: الروابط                                           -->
+        <!-- ============================================================ -->
+        <div class="lesson-card" data-lesson="5">
+          <div class="lesson-number">5</div>
+          <div class="lesson-head">
+            <span class="lesson-icon">🔗</span>
+            <h3 class="lesson-title">الروابط — &lt;a&gt;</h3>
+            <span class="lesson-badge">1 تاج</span>
+          </div>
+          <div class="lesson-body tag-list">
+
+            <div class="tag-card">
+              <div class="tag-visual-row">
+                <div class="tag-visual">
+                  <div class="tag-pill">&lt;a&gt; &lt;/a&gt;</div>
+                  <div class="tag-sticker">🚪 رابط</div>
+                </div>
+              </div>
+              <div class="tag-content">
+                <div class="tag-section"><span class="tag-label">📖 المعنى:</span> <strong>A</strong>nchor = رابِط أو مِرساة. بيخلّي المستخدم يضغط على نص وينتقل لصفحة تانية 🚪</div>
+                <div class="tag-section importance">
+                  <span class="tag-label">🎯 أهميته:</span>
+                  <ul>
+                    <li>لينك بين الصفحات — عشان تنتقل من صفحة للتانية 🌐</li>
+                    <li>خاصية <strong>href</strong> تحدد الرابط (الوجهة)</li>
+                    <li><strong>target="_blank"</strong> يفتح الرابط في نافذة جديدة 🪟</li>
+                    <li>النص بين &lt;a&gt; و &lt;/a&gt; هو اللي المستخدم يشوفه ويضغط عليه 👆</li>
+                  </ul>
+                </div>
+                <div class="tag-section">
+                  <span class="tag-label">💻 مثال:</span>
+                  <div class="lesson-code"><pre><code>&lt;a href="https://google.com"&gt;
+  👈 اضغط عشان تروح لجوجل
+&lt;/a&gt;</code></pre></div>
+                </div>
+                <button class="btn btn-sm btn-code" data-code="7">▶ جرّب</button>
+              </div>
+              <div class="tag-questions">
+                <div class="mq-question" data-q="0">
+                  <p class="mq-q-text">اختياري: وسم الرابط هو إيه؟</p>
+                  <div class="mq-options">
+                    <button class="mq-opt" data-correct="true">&lt;a&gt;</button>
+                    <button class="mq-opt" data-correct="false">&lt;link&gt;</button>
+                    <button class="mq-opt" data-correct="false">&lt;href&gt;</button>
+                  </div>
+                  <div class="mq-feedback"></div>
+                </div>
+                <div class="mq-question" data-q="1">
+                  <p class="mq-q-text">اختياري: الخاصية اللي تحدد رابط الصفحة؟</p>
+                  <div class="mq-options">
+                    <button class="mq-opt" data-correct="false">src</button>
+                    <button class="mq-opt" data-correct="true">href</button>
+                    <button class="mq-opt" data-correct="false">link</button>
+                  </div>
+                  <div class="mq-feedback"></div>
+                </div>
+                <div class="wq-question" data-q="0" data-answer="a">
+                  <p class="wq-q-text">كتابي: ما وسم الرابط؟ <code>&lt;____&gt;</code></p>
+                  <div class="wq-answer">
+                    <input type="text" class="wq-input" placeholder="اكتب الجواب..." dir="ltr">
+                    <button class="btn btn-xs btn-wq-check">✔ تحقق</button>
+                  </div>
+                  <div class="wq-feedback"></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- ============================================================ -->
+        <!-- الدرس 6: الصور                                            -->
+        <!-- ============================================================ -->
+        <div class="lesson-card" data-lesson="6">
+          <div class="lesson-number">6</div>
+          <div class="lesson-head">
+            <span class="lesson-icon">🖼️</span>
+            <h3 class="lesson-title">الصور — &lt;img&gt;</h3>
+            <span class="lesson-badge">1 تاج</span>
+          </div>
+          <div class="lesson-body tag-list">
+
+            <div class="tag-card">
+              <div class="tag-visual-row">
+                <div class="tag-visual">
+                  <div class="tag-pill t-self">&lt;img&gt;</div>
+                  <div class="tag-sticker">🖼️ صورة</div>
+                </div>
+              </div>
+              <div class="tag-content">
+                <div class="tag-section"><span class="tag-label">📖 المعنى:</span> <strong>Im</strong>a<strong>g</strong>e = صورة. بنضيف بيه <strong>صور</strong> لصفحتنا 🌄</div>
+                <div class="tag-section importance">
+                  <span class="tag-label">🎯 أهميته:</span>
+                  <ul>
+                    <li><strong>src</strong> = مسار الصورة (رابطها أو ملفها) 📍</li>
+                    <li><strong>alt</strong> = وصف الصورة (لو ماتحمّلتش). مهم للمكفوفين 🔤</li>
+                    <li><strong>width</strong> و <strong>height</strong> = حجم الصورة 📏</li>
+                    <li>وسم <strong>مفرد</strong> — مايحتاجش &lt;/img&gt; 👌</li>
+                  </ul>
+                </div>
+                <div class="tag-section">
+                  <span class="tag-label">💻 مثال:</span>
+                  <div class="lesson-code"><pre><code>&lt;img src="صورتي.jpg"
+     alt="صورتي الشخصية"
+     width="200"&gt;</code></pre></div>
+                </div>
+                <button class="btn btn-sm btn-code" data-code="9">▶ جرّب</button>
+              </div>
+              <div class="tag-questions">
+                <div class="mq-question" data-q="0">
+                  <p class="mq-q-text">اختياري: وسم الصورة هو إيه؟</p>
+                  <div class="mq-options">
+                    <button class="mq-opt" data-correct="false">&lt;pic&gt;</button>
+                    <button class="mq-opt" data-correct="true">&lt;img&gt;</button>
+                    <button class="mq-opt" data-correct="false">&lt;image&gt;</button>
+                  </div>
+                  <div class="mq-feedback"></div>
+                </div>
+                <div class="mq-question" data-q="1">
+                  <p class="mq-q-text">اختياري: &lt;img&gt; وسم ...</p>
+                  <div class="mq-options">
+                    <button class="mq-opt" data-correct="false">زوجي (يحتاج إغلاق)</button>
+                    <button class="mq-opt" data-correct="true">مفرد (مايحتاجش)</button>
+                  </div>
+                  <div class="mq-feedback"></div>
+                </div>
+                <div class="wq-question" data-q="0" data-answer="img">
+                  <p class="wq-q-text">كتابي: ما وسم الصورة؟ <code>&lt;____&gt;</code></p>
+                  <div class="wq-answer">
+                    <input type="text" class="wq-input" placeholder="اكتب الجواب..." dir="ltr">
+                    <button class="btn btn-xs btn-wq-check">✔ تحقق</button>
+                  </div>
+                  <div class="wq-feedback"></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- ============================================================ -->
+        <!-- الدرس 7: القوائم                                           -->
+        <!-- ============================================================ -->
+        <div class="lesson-card" data-lesson="7">
+          <div class="lesson-number">7</div>
+          <div class="lesson-head">
+            <span class="lesson-icon">📋</span>
+            <h3 class="lesson-title">القوائم — ul, ol, li</h3>
+            <span class="lesson-badge">3 تاجات</span>
+          </div>
+          <div class="lesson-body tag-list">
+
+            <!-- ===== التاج: ul ===== -->
+            <div class="tag-card">
+              <div class="tag-visual-row">
+                <div class="tag-visual">
+                  <div class="tag-pill">&lt;ul&gt; &lt;/ul&gt;</div>
+                  <div class="tag-sticker">📌 غير مرتبة</div>
+                </div>
+              </div>
+              <div class="tag-content">
+                <div class="tag-section"><span class="tag-label">📖 المعنى:</span> <strong>U</strong>nordered <strong>L</strong>ist = قائمة غير مرتبة. بتظهر <strong>بنقط</strong> (•) 📌</div>
+                <div class="tag-section importance"><span class="tag-label">🎯 أهميته:</span> لما الترتيب مش مهم — قائمة تسوق، هوايات، فواكه 🛒</div>
+                <div class="tag-section"><span class="tag-label">💻 مثال:</span>
+                  <div class="lesson-code"><pre><code>&lt;ul&gt;
+  &lt;li&gt;🍎 تفاح&lt;/li&gt;
+  &lt;li&gt;🍌 موز&lt;/li&gt;
+&lt;/ul&gt;</code></pre></div>
+                </div>
+                <button class="btn btn-sm btn-code" data-code="11">▶ جرّب</button>
+              </div>
+              <div class="tag-questions">
+                <div class="wq-question" data-q="0" data-answer="ul">
+                  <p class="wq-q-text">كتابي: ما وسم القائمة غير المرتبة (بنقط)؟ <code>&lt;____&gt;</code></p>
+                  <div class="wq-answer">
+                    <input type="text" class="wq-input" placeholder="اكتب الجواب..." dir="ltr">
+                    <button class="btn btn-xs btn-wq-check">✔ تحقق</button>
+                  </div>
+                  <div class="wq-feedback"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ===== التاج: ol ===== -->
+            <div class="tag-card">
+              <div class="tag-visual-row">
+                <div class="tag-visual">
+                  <div class="tag-pill">&lt;ol&gt; &lt;/ol&gt;</div>
+                  <div class="tag-sticker">🔢 مرتبة</div>
+                </div>
+              </div>
+              <div class="tag-content">
+                <div class="tag-section"><span class="tag-label">📖 المعنى:</span> <strong>O</strong>rdered <strong>L</strong>ist = قائمة مرتبة. بتظهر <strong>بأرقام</strong> (1, 2, 3) 🔢</div>
+                <div class="tag-section importance"><span class="tag-label">🎯 أهميته:</span> لما الترتيب مهم — خطوات، تصنيفات، تعليمات 👣</div>
+                <div class="tag-section"><span class="tag-label">💻 مثال:</span>
+                  <div class="lesson-code"><pre><code>&lt;ol&gt;
+  &lt;li&gt;أصحى&lt;/li&gt;
+  &lt;li&gt;أتعلم HTML&lt;/li&gt;
+  &lt;li&gt;ألعب 🎮&lt;/li&gt;
+&lt;/ol&gt;</code></pre></div>
+                </div>
+                <button class="btn btn-sm btn-code" data-code="12">▶ جرّب</button>
+              </div>
+              <div class="tag-questions">
+                <div class="wq-question" data-q="1" data-answer="ol">
+                  <p class="wq-q-text">كتابي: ما وسم القائمة المرتبة (بأرقام)؟ <code>&lt;____&gt;</code></p>
+                  <div class="wq-answer">
+                    <input type="text" class="wq-input" placeholder="اكتب الجواب..." dir="ltr">
+                    <button class="btn btn-xs btn-wq-check">✔ تحقق</button>
+                  </div>
+                  <div class="wq-feedback"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ===== التاج: li ===== -->
+            <div class="tag-card">
+              <div class="tag-visual-row">
+                <div class="tag-visual">
+                  <div class="tag-pill">&lt;li&gt; &lt;/li&gt;</div>
+                  <div class="tag-sticker">📦 عنصر</div>
+                </div>
+              </div>
+              <div class="tag-content">
+                <div class="tag-section"><span class="tag-label">📖 المعنى:</span> <strong>L</strong>ist <strong>I</strong>tem = عنصر القائمة. دايمًا جوة &lt;ul&gt; أو &lt;ol&gt; 📦</div>
+                <div class="tag-section importance"><span class="tag-label">🎯 أهميته:</span> من غير &lt;li&gt; القائمة مافيهاش حاجات! هو اللي بيحتوي النص 📝</div>
+                <div class="tag-section"><span class="tag-label">💻 مثال:</span>
+                  <div class="lesson-code"><pre><code>&lt;ul&gt;
+  &lt;li&gt;عنصر 1&lt;/li&gt;
+  &lt;li&gt;عنصر 2&lt;/li&gt;
+&lt;/ul&gt;</code></pre></div>
+                </div>
+                <button class="btn btn-sm btn-code" data-code="11">▶ جرّب</button>
+              </div>
+              <div class="tag-questions">
+                <div class="wq-question" data-q="2" data-answer="li">
+                  <p class="wq-q-text">كتابي: ما وسم عنصر القائمة؟ <code>&lt;____&gt;</code></p>
+                  <div class="wq-answer">
+                    <input type="text" class="wq-input" placeholder="اكتب الجواب..." dir="ltr">
+                    <button class="btn btn-xs btn-wq-check">✔ تحقق</button>
+                  </div>
+                  <div class="wq-feedback"></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- ============================================================ -->
+        <!-- الدرس 8: الجداول                                           -->
+        <!-- ============================================================ -->
+        <div class="lesson-card" data-lesson="8">
+          <div class="lesson-number">8</div>
+          <div class="lesson-head">
+            <span class="lesson-icon">📊</span>
+            <h3 class="lesson-title">الجداول — table, tr, th, td</h3>
+            <span class="lesson-badge">4 تاجات</span>
+          </div>
+          <div class="lesson-body tag-list">
+
+            <!-- ===== التاج: table ===== -->
+            <div class="tag-card">
+              <div class="tag-visual-row">
+                <div class="tag-visual">
+                  <div class="tag-pill">&lt;table&gt; &lt;/table&gt;</div>
+                  <div class="tag-sticker">📋 كل الجدول</div>
+                </div>
+              </div>
+              <div class="tag-content">
+                <div class="tag-section"><span class="tag-label">📖 المعنى:</span> <strong>Table</strong> = جدول. بيحتوي كل حاجة في الجدول 📋</div>
+                <div class="tag-section importance"><span class="tag-label">🎯 أهميته:</span> هو الحاوية الكبيرة للجدول كله — كل الصفوف والخلايا جواه</div>
+                <div class="tag-section"><span class="tag-label">💻 مثال:</span>
+                  <div class="lesson-code"><pre><code>&lt;table border="1"&gt;
+  &lt;tr&gt;
+    &lt;th&gt;الاسم&lt;/th&gt;
+    &lt;th&gt;الدرجة&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;HTML&lt;/td&gt;
+    &lt;td&gt;100%&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;</code></pre></div>
+                </div>
+                <button class="btn btn-sm btn-code" data-code="14">▶ جرّب</button>
+              </div>
+              <div class="tag-questions">
+                <div class="wq-question" data-q="0" data-answer="table">
+                  <p class="wq-q-text">كتابي: ما وسم الجدول؟ <code>&lt;____&gt;</code></p>
+                  <div class="wq-answer">
+                    <input type="text" class="wq-input" placeholder="اكتب الجواب..." dir="ltr">
+                    <button class="btn btn-xs btn-wq-check">✔ تحقق</button>
+                  </div>
+                  <div class="wq-feedback"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ===== التاج: tr ===== -->
+            <div class="tag-card">
+              <div class="tag-visual-row">
+                <div class="tag-visual">
+                  <div class="tag-pill">&lt;tr&gt; &lt;/tr&gt;</div>
+                  <div class="tag-sticker">📏 صف</div>
+                </div>
+              </div>
+              <div class="tag-content">
+                <div class="tag-section"><span class="tag-label">📖 المعنى:</span> <strong>T</strong>able <strong>R</strong>ow = صف الجدول. كل خط أفقي في الجدول 📏</div>
+                <div class="tag-section importance"><span class="tag-label">🎯 أهميته:</span> بيقسّم الجدول لصفوف — كل صف فيه بيانات شخص أو حاجة</div>
+              </div>
+              <div class="tag-questions">
+                <div class="wq-question" data-q="1" data-answer="tr">
+                  <p class="wq-q-text">كتابي: ما وسم صف الجدول؟ <code>&lt;____&gt;</code></p>
+                  <div class="wq-answer">
+                    <input type="text" class="wq-input" placeholder="اكتب الجواب..." dir="ltr">
+                    <button class="btn btn-xs btn-wq-check">✔ تحقق</button>
+                  </div>
+                  <div class="wq-feedback"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ===== التاج: th ===== -->
+            <div class="tag-card">
+              <div class="tag-visual-row">
+                <div class="tag-visual">
+                  <div class="tag-pill">&lt;th&gt; &lt;/th&gt;</div>
+                  <div class="tag-sticker">🏷️ عنوان عمود</div>
+                </div>
+              </div>
+              <div class="tag-content">
+                <div class="tag-section"><span class="tag-label">📖 المعنى:</span> <strong>T</strong>able <strong>H</strong>eader = عنوان العمود. بيظهر <strong>غامق</strong> وفي النص 🏷️</div>
+                <div class="tag-section importance"><span class="tag-label">🎯 أهميته:</span> يوصف البيانات اللي في كل عمود — مثلاً "الاسم" و "الدرجة" 📊</div>
+              </div>
+              <div class="tag-questions">
+                <div class="wq-question" data-q="2" data-answer="th">
+                  <p class="wq-q-text">كتابي: ما وسم عنوان العمود في الجدول؟ <code>&lt;____&gt;</code></p>
+                  <div class="wq-answer">
+                    <input type="text" class="wq-input" placeholder="اكتب الجواب..." dir="ltr">
+                    <button class="btn btn-xs btn-wq-check">✔ تحقق</button>
+                  </div>
+                  <div class="wq-feedback"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ===== التاج: td ===== -->
+            <div class="tag-card">
+              <div class="tag-visual-row">
+                <div class="tag-visual">
+                  <div class="tag-pill">&lt;td&gt; &lt;/td&gt;</div>
+                  <div class="tag-sticker">📦 خلية بيانات</div>
+                </div>
+              </div>
+              <div class="tag-content">
+                <div class="tag-section"><span class="tag-label">📖 المعنى:</span> <strong>T</strong>able <strong>D</strong>ata = خلية بيانات. فيها المعلومات الفعلية 📦</div>
+                <div class="tag-section importance"><span class="tag-label">🎯 أهميته:</span> بيحتوي البيانات الحقيقية — الأرقام، الأسماء، النتائج 📝</div>
+              </div>
+              <div class="tag-questions">
+                <div class="wq-question" data-q="3" data-answer="td">
+                  <p class="wq-q-text">كتابي: ما وسم خلية البيانات في الجدول؟ <code>&lt;____&gt;</code></p>
+                  <div class="wq-answer">
+                    <input type="text" class="wq-input" placeholder="اكتب الجواب..." dir="ltr">
+                    <button class="btn btn-xs btn-wq-check">✔ تحقق</button>
+                  </div>
+                  <div class="wq-feedback"></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- الاختبار العملي                                              -->
+  <!-- ============================================================ -->
+  <section class="exam" id="exam">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">🧪 الاختبار العملي</h2>
+        <p class="section-desc">هل تقدر تكتب HTML بنفسك؟ جرب المهام دي! <strong>اكتب الكود</strong> واضغط <strong>تحقق</strong> 🎯</p>
+      </div>
+      <div class="exam-progress">
+        <div class="exam-progress-bar"><div class="exam-progress-fill" id="examProgressFill"></div></div>
+        <span class="exam-progress-text" id="examProgressText">0 / 6</span>
+      </div>
+      <div class="exam-grid" id="examGrid">
+
+        <!-- ===== المهمة 1 ===== -->
+        <div class="exam-task" data-exam="1">
+          <div class="exam-head">
+            <span class="exam-number">1</span>
+            <h4 class="exam-title">📄 بناء صفحة أساسية</h4>
+            <span class="exam-status" id="examStatus1">⏳</span>
+          </div>
+          <div class="exam-body">
+            <p class="exam-desc">اكتب صفحة HTML كاملة فيها: <code>&lt;!DOCTYPE html&gt;</code> و <code>&lt;html&gt;</code> و <code>&lt;head&gt;</code> و <code>&lt;title&gt;</code> و <code>&lt;body&gt;</code>.</p>
+            <textarea class="exam-textarea" id="examCode1" dir="ltr" spellcheck="false" placeholder="اكتب كود HTML هنا..."></textarea>
+            <div class="exam-actions">
+              <button class="btn btn-sm btn-exam-check" data-exam="1">🔍 تحقق</button>
+              <button class="btn btn-sm btn-exam-hint" data-exam="1">💡 مساعدة</button>
+            </div>
+            <div class="exam-feedback" id="examFeedback1"></div>
+          </div>
+        </div>
+
+        <!-- ===== المهمة 2 ===== -->
+        <div class="exam-task" data-exam="2">
+          <div class="exam-head">
+            <span class="exam-number">2</span>
+            <h4 class="exam-title">🪜 العناوين</h4>
+            <span class="exam-status" id="examStatus2">⏳</span>
+          </div>
+          <div class="exam-body">
+            <p class="exam-desc">اكتب صفحة HTML فيها <strong>h1</strong> و <strong>h2</strong> و <strong>h3</strong> — كل عنوان بيه نص مختلف (مثلاً: "مرحباً"، "عن HTML"، "أساسيات").</p>
+            <textarea class="exam-textarea" id="examCode2" dir="ltr" spellcheck="false" placeholder="اكتب كود HTML هنا..."></textarea>
+            <div class="exam-actions">
+              <button class="btn btn-sm btn-exam-check" data-exam="2">🔍 تحقق</button>
+              <button class="btn btn-sm btn-exam-hint" data-exam="2">💡 مساعدة</button>
+            </div>
+            <div class="exam-feedback" id="examFeedback2"></div>
+          </div>
+        </div>
+
+        <!-- ===== المهمة 3 ===== -->
+        <div class="exam-task" data-exam="3">
+          <div class="exam-head">
+            <span class="exam-number">3</span>
+            <h4 class="exam-title">💬 الفقرات والأسطر</h4>
+            <span class="exam-status" id="examStatus3">⏳</span>
+          </div>
+          <div class="exam-body">
+            <p class="exam-desc">اكتب صفحة فيها <strong>فقرة (&lt;p&gt;)</strong> وفي جوة الفقرة استخدم <strong>&lt;br&gt;</strong> عشان تنزل لسطر جديد جوة نفس الفقرة.</p>
+            <textarea class="exam-textarea" id="examCode3" dir="ltr" spellcheck="false" placeholder="اكتب كود HTML هنا..."></textarea>
+            <div class="exam-actions">
+              <button class="btn btn-sm btn-exam-check" data-exam="3">🔍 تحقق</button>
+              <button class="btn btn-sm btn-exam-hint" data-exam="3">💡 مساعدة</button>
+            </div>
+            <div class="exam-feedback" id="examFeedback3"></div>
+          </div>
+        </div>
+
+        <!-- ===== المهمة 4 ===== -->
+        <div class="exam-task" data-exam="4">
+          <div class="exam-head">
+            <span class="exam-number">4</span>
+            <h4 class="exam-title">🔗 رابط + 🖼️ صورة</h4>
+            <span class="exam-status" id="examStatus4">⏳</span>
+          </div>
+          <div class="exam-body">
+            <p class="exam-desc">اكتب صفحة فيها: <strong>رابط (&lt;a&gt;)</strong> عشان يروح لجوجل، و <strong>صورة (&lt;img&gt;)</strong> عليها خاصية <strong>src</strong> و <strong>alt</strong>.</p>
+            <textarea class="exam-textarea" id="examCode4" dir="ltr" spellcheck="false" placeholder="اكتب كود HTML هنا..."></textarea>
+            <div class="exam-actions">
+              <button class="btn btn-sm btn-exam-check" data-exam="4">🔍 تحقق</button>
+              <button class="btn btn-sm btn-exam-hint" data-exam="4">💡 مساعدة</button>
+            </div>
+            <div class="exam-feedback" id="examFeedback4"></div>
+          </div>
+        </div>
+
+        <!-- ===== المهمة 5 ===== -->
+        <div class="exam-task" data-exam="5">
+          <div class="exam-head">
+            <span class="exam-number">5</span>
+            <h4 class="exam-title">📋 قائمة مرتبة</h4>
+            <span class="exam-status" id="examStatus5">⏳</span>
+          </div>
+          <div class="exam-body">
+            <p class="exam-desc">اكتب صفحة فيها <strong>قائمة مرتبة (&lt;ol&gt;)</strong> فيها <strong>3 عناصر (&lt;li&gt;)</strong> على الأقل (مثلاً: خطواتك لتعلم HTML).</p>
+            <textarea class="exam-textarea" id="examCode5" dir="ltr" spellcheck="false" placeholder="اكتب كود HTML هنا..."></textarea>
+            <div class="exam-actions">
+              <button class="btn btn-sm btn-exam-check" data-exam="5">🔍 تحقق</button>
+              <button class="btn btn-sm btn-exam-hint" data-exam="5">💡 مساعدة</button>
+            </div>
+            <div class="exam-feedback" id="examFeedback5"></div>
+          </div>
+        </div>
+
+        <!-- ===== المهمة 6 ===== -->
+        <div class="exam-task" data-exam="6">
+          <div class="exam-head">
+            <span class="exam-number">6</span>
+            <h4 class="exam-title">📊 جدول</h4>
+            <span class="exam-status" id="examStatus6">⏳</span>
+          </div>
+          <div class="exam-body">
+            <p class="exam-desc">اكتب صفحة فيها <strong>جدول (&lt;table&gt;)</strong> بصف عنوان (&lt;tr&gt; + &lt;th&gt;) وصفين بيانات (&lt;tr&gt; + &lt;td&gt;).</p>
+            <textarea class="exam-textarea" id="examCode6" dir="ltr" spellcheck="false" placeholder="اكتب كود HTML هنا..."></textarea>
+            <div class="exam-actions">
+              <button class="btn btn-sm btn-exam-check" data-exam="6">🔍 تحقق</button>
+              <button class="btn btn-sm btn-exam-hint" data-exam="6">💡 مساعدة</button>
+            </div>
+            <div class="exam-feedback" id="examFeedback6"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ساحة التجربة ===== -->
+  <section class="playground" id="playground">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">🎮 ساحة التجربة</h2>
+        <p class="section-desc">اكتب كود HTML وجرّبه على طول!</p>
+      </div>
+      <div class="playground-container">
+        <div class="playground-editor">
+          <div class="playground-toolbar">
+            <span class="toolbar-label">✏️ اكتب الكود</span>
+            <div class="toolbar-actions">
+              <button class="btn btn-xs btn-run" id="runCode">▶ تشغيل</button>
+              <button class="btn btn-xs btn-clear" id="clearCode">🗑 مسح</button>
+            </div>
+          </div>
+          <textarea id="codeEditor" class="code-editor" spellcheck="false" dir="ltr">&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;body&gt;
+  &lt;h1&gt;أهلاً! 👋&lt;/h1&gt;
+  &lt;p&gt;أنا بتعلم HTML مع مولوتوف 🤖&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea>
+          <div class="playground-samples">
+            <span class="samples-label">📂 أمثلة:</span>
+            <button class="btn btn-xs btn-sample" data-sample="1">صفحة كاملة</button>
+            <button class="btn btn-xs btn-sample" data-sample="3">عناوين</button>
+            <button class="btn btn-xs btn-sample" data-sample="5">فقرات</button>
+            <button class="btn btn-xs btn-sample" data-sample="7">روابط</button>
+            <button class="btn btn-xs btn-sample" data-sample="9">صور</button>
+            <button class="btn btn-xs btn-sample" data-sample="11">قوائم</button>
+            <button class="btn btn-xs btn-sample" data-sample="14">جداول</button>
+            <button class="btn btn-xs btn-sample" data-sample="16">تنسيق نصوص</button>
+          </div>
+        </div>
+        <div class="playground-preview">
+          <div class="preview-toolbar">
+            <span class="toolbar-label">👁️ المعاينة</span>
+            <button class="btn btn-xs btn-refresh" id="refreshPreview">🔄</button>
+          </div>
+          <iframe id="previewFrame" class="preview-frame" sandbox="allow-scripts"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="scores" id="scores">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">🏆 نقاطك</h2>
+        <p class="section-desc">كل إجابة صحيحة = ⭐ نجمة! جاوب على الأسئلة كلها وكن بطل HTML!</p>
+      </div>
+      <div class="scores-container">
+        <div class="scores-card">
+          <div class="scores-robot-big">🤖</div>
+          <div class="scores-stars" id="starsContainer"></div>
+          <div class="scores-text"><span id="scoreCount">0</span> ⭐ / <span id="scoreTotal">0</span></div>
+          <div class="scores-message" id="scoresMessage">جاوب على الأسئلة عشان تجمع النجوم 🌟</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo"><span class="logo-icon">🤖</span><span class="logo-text">مولوتوف</span></div>
+        <p class="footer-text">تعلم HTML للأطفال — شرح كل تاج بالتفصيل 💜</p>
+        <p class="footer-copy">Molotov © 2026 🤖✨</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== شهادة التقدير ===== -->
+  <div class="cert-overlay" id="certOverlay">
+    <div class="cert-modal" id="certModal">
+      <div class="cert-header">
+        <span class="cert-icon">🏆</span>
+        <h3 class="cert-title">شهادة تقدير</h3>
+      </div>
+      <div class="cert-body">
+        <p class="cert-greeting">🎉 مبروك!</p>
+        <p class="cert-name" id="certName"></p>
+        <p class="cert-text">لقد أكملت <strong>جميع الدروس</strong> و <strong>جمعت كل النجوم</strong> و <strong>اجتزت الاختبار العملي</strong>! 🎯</p>
+        <div class="cert-stars" id="certStars"></div>
+        <p class="cert-desc">أنت الآن <strong>مُبرمِج HTML</strong> حقيقي! 💻✨<br>تقدر تبني أي صفحة HTML بنفسك 💪</p>
+        <div class="cert-footer-text">
+          <span>🤖 مولوتوف</span>
+          <span>📅 <span id="certDate"></span></span>
+        </div>
+      </div>
+      <div class="cert-actions">
+        <button class="btn btn-primary" id="certPrint">🖨️ طباعة</button>
+        <button class="btn btn-outline" id="certClose">✖ إغلاق</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
